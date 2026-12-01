@@ -20,6 +20,7 @@ I also possess a wealth of experience in the corporate world. Concretely, I have
 <p>Human-Conversational Recommender System, Agentic AI, Natural Language Processing, Trustworthy AI, AI Safety, Large Language Models, and Causal Reasoning.</p>
 
 <font face="Helvetica" color="Cadetblue" size=5pt >Latest News</font>  
+<p align="left">Dec, 2026 &ensp; 🔥 One paper "RoSE" is accepted by AAAI 2027</p>
 <p align="left">Oct, 2026 &ensp; 🔥 I am honored to serve as an <strong>Area Chair</strong> for ACL ARR (Otc 2026). </p>
 <p align="left">Oct, 2026 &ensp; 🔥 I was honored to receive the <strong>Outstanding Reviewer Award</strong> at EMNLP 2026. </p>
 <p align="left">Sep, 2026 &ensp; 🔥 One paper "Felid" is accepted by NeurIPS 2026 (<font face="Helvetica" color="red">Oral</font>) [Top 0.36%]</p>
